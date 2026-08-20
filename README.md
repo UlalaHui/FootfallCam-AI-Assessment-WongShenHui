@@ -1,6 +1,3 @@
-# FootfallCam-AI-Assessment-WongShenHui
-AI_Evaluation_Test
-
 # FootfallCam – Graduate AI Engineer Assessment
 
 **Candidate:** Wong Shen Hui  
@@ -13,7 +10,7 @@ AI_Evaluation_Test
 
 Given a sample surveillance video (`sample.mp4`), the goal is to:
 
-1. Identify which frames contain a staff member
+1. Identify which frames contain a staff member  
 2. Locate the staff’s (x, y) coordinates when present
 
 **Staff definition:** A person wearing the company name-tag logo.
@@ -57,18 +54,19 @@ Three detection variants were implemented:
 
 ### Visualizations
 
-Trajectory and heatmap visualizations are available under the `Results/Visualizations/` folder for all three versions.
+Trajectory and heatmap visualizations are available in the `results/` folder.
 
 ---
 
 ## 4. How to Run
 
-1. Open the notebook: `Notebook/AI_Evaluation_Test.ipynb`
+1. Open the notebook: `notebook/AI_Evaluation_Test.ipynb`
 2. Upload `sample.mp4` and the logo templates (`gg1.png`, `gg2.png`, `gg3.png`)
 3. Run the cells in order
 4. Results (videos, CSVs, visualizations) will be generated automatically
 
 **Requirements:**
+
 - Google Colab (recommended) or local environment with:
   - `ultralytics`
   - `opencv-python`
@@ -79,18 +77,22 @@ Trajectory and heatmap visualizations are available under the `Results/Visualiza
 ---
 
 ## 5. Repository Structure
+FootfallCam-AI-Assessment-WongShenHui/
+│
 ├── README.md
-├── Documentation/
-│   ├── Solution_Documentation.pdf          # Official 1-2 page documentation
-│   └── Technical_Notes.pdf                 # Detailed technical explanation
-├── Notebook/
-│   └── AI_Evaluation_Test.ipynb
-├── Results/
-│   ├── Videos/
-│   ├── CSV/
-│   └── Visualizations/
-└── Extras/                                 # Intermediate files & templates
-text---
+├── documentation/
+│   └── Staff_Detection_Solution.pdf      # Official 1-2 page documentation
+├── notebook/
+│   └── AI_Evaluation_Test.ipynb          # Final Colab notebook
+├── results/
+│   ├── result_staff_detection_sticky.mp4 # Best version (recommended)
+│   ├── staff_detections_sticky.csv
+│   ├── trajectory_sticky.png
+│   └── heatmap_sticky.png
+└── extras/                               # Optional extra versions
+├── result_staff_detection.mp4        # Single highest score
+├── result_staff_detection_multi.mp4
+└── other visualisations
 
 ## 6. Notes
 
